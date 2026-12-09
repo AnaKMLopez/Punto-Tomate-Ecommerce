@@ -1,5 +1,5 @@
 ﻿<div align="center">
- <img width="2752" height="1536" alt="PuntoTomate - Logo" src="https://github.com/user-attachments/assets/fcd066cf-7e4d-4826-a14a-7970a1a5e9c9" width="420" />
+ <img src="Punto-Tomate-Ecommerce/PuntoTomate-Logo.jpeg" alt="Punto Tomate Logo" width="420" />
 
   <h3>Tu hogar protegido, tu negocio en control</h3>
   <p>
