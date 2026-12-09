@@ -1,5 +1,5 @@
 ﻿<div align="center">
-  <img src="/PuntoTomate-Logo.jpeg" alt="Punto Tomate Logo" width="420" />
+  <img src="./PuntoTomate-Logo.jpeg" alt="Punto Tomate Logo" width="420" />
 
   <h3>Tu hogar protegido, tu negocio en control</h3>
   <p>
